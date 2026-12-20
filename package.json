@@ -1,0 +1,23 @@
+{
+  "name": "gujarati-recipe-ai-chatbot",
+  "version": "1.0.0",
+  "description": "Gujarati Recipe AI Chatbot – Your Personal Gujarati Cooking Assistant (રસોઈ મિત્ર)",
+  "scripts": {
+    "dev:backend": "uvicorn backend.main:app --reload --port 8000",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "test:backend": "python -m pytest backend/tests/test_all.py -v",
+    "install:all": "pip install -r requirements.txt && npm install --prefix frontend"
+  },
+  "keywords": [
+    "gujarati-recipes",
+    "rag",
+    "ai-chatbot",
+    "fastapi",
+    "faiss",
+    "react",
+    "food-tech"
+  ],
+  "author": "Antigravity AI/ML Engineering",
+  "license": "MIT"
+}
